@@ -1,0 +1,13 @@
+date,time,payment,money,coffee
+2026-12-01,08:10,card,40.0,Espresso
+2026-12-01,09:25,cash,55.0,Americano
+2026-12-01,11:40,card,65.0,Latte
+2026-12-01,15:05,card,50.0,Cappuccino
+2026-12-02,08:30,cash,40.0,Espresso
+2026-12-02,10:15,card,60.0,Flat White
+2026-12-02,12:20,card,65.0,Latte
+2026-12-02,16:45,cash,55.0,Americano
+2026-12-03,09:00,card,50.0,Cappuccino
+2026-12-03,11:10,cash,60.0,Flat White
+2026-12-03,14:35,card,70.0,Mocha
+2026-12-03,17:20,card,50.0,Cappuccino
